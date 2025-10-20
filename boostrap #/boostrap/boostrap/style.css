@@ -1,0 +1,295 @@
+@font-face{
+    font-family: 'Gilroy';
+    src: url("/gilroy/Gilroy-Bold.ttf") format('truetype');
+}
+:root{
+    --bg-color:#FDEDD0;
+    --font-color: #002A48;
+    --btnColor: #003459;
+    --muted-color: #667479;
+    --radius: 16px;
+    --radius-sm: 8px;
+    --shadow-sm: 0 1px 2px rgba(0,0,0,0.06);
+    --shadow-md: 0 6px 16px rgba(0,0,0,0.08);
+    --shadow-lg: 0 12px 24px rgba(0,0,0,0.12);
+    --transition: 180ms ease;
+}
+ 
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+/* Base typography */
+body{
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji", "Segoe UI Symbol";
+    color: var(--font-color);
+    background-color: #fff;
+    line-height: 1.6;
+}
+h1,h2,h3,h4,h5,h6{ color: var(--font-color); margin-bottom: 0.5rem; font-weight: 700; }
+p{ color: var(--muted-color); }
+a{ transition: color var(--transition); }
+img{ display:block; }
+/* Global link hover */
+a:hover{ color: var(--btnColor); text-decoration: underline; }
+
+/* Buttons */
+.btn{
+    transition: all var(--transition);
+    box-shadow: var(--shadow-sm);
+}
+.btn:hover{ box-shadow: var(--shadow-md); }
+.btn:focus{ outline: 2px solid rgba(0,52,89,.25); outline-offset: 2px; }
+.btn-primary{ background-color: var(--btnColor); border-color: var(--btnColor); }
+.btn-primary:hover{ background-color: #002a48; border-color: #002a48; }
+
+/* Navbar */
+.navbar{
+    font-family: 'Gilroy';
+    border-top: 8px solid white;
+}
+.navbar li a{
+    color: var(--font-color);
+    font-family:'Gilroy '!important;
+}
+.navbar li a:hover{
+    color: var(--btnColor);
+    text-decoration: none; /* keep navbar clean */
+}
+input[type="search" ] {
+    font-size: 12px;
+}
+.d-flex .btn{
+    color: white;
+    background-color:var(--btnColor);
+    font-size: 12px;
+}
+.d-flex .btn:hover{
+    color: white;
+}
+.navbar .navbar-toggler{
+    color: var(--bg-color);
+}
+.navbar-toggler span{
+    background-color: var(--btnColor);
+}
+#carouselExampleIndicators{
+    height:55vh;
+}
+
+/*  landing */
+#container{
+    width: 100vw;
+    background: var(--bg-color);
+    border-radius: 1rem;
+    height: 527px;
+    position: absolute;
+    top: 0;
+   
+}
+.container p{
+    font-size: 0.5rem;
+    color: #242B33;
+}
+ 
+
+#btn5{
+    color: var(--font-color);
+    text-transform: capitalize;
+    
+}
+#View{
+    color: var(--font-color);
+    background-color:transparent;
+     font-size: 12px;
+     border: 1px solid #003459;
+}
+.pt-5 .position-absolute {
+    top: 16%;
+}
+
+/*  */
+.pets{
+    padding-top: 500px;
+}
+.row{
+    gap: 0.75rem;
+}
+.col{
+    text-align: justify;
+    background-color: white;
+    box-shadow: 1px 4px 4px 1px #c5c5c3;
+    border-radius: 16px;
+    padding-top: 0.25rem;
+    transition: transform var(--transition), box-shadow var(--transition);
+ 
+   
+}
+/* Product tile hover */
+.pets .col:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+    cursor: pointer;
+}
+.col h4{
+    font-size: 16px ;
+    color: var(--btnColor);
+    font-weight: bold;
+    margin-left: 2px;
+    margin-top: 4px ;
+}
+
+.col pre{
+    font-size: 14px;
+    color: #667479;
+}
+.col img{
+    margin-top: 0.5rem ;
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+/* more frind  */
+#More{
+    height: 326px ;
+    background: url('img/Banner\ \(1\).png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 60px ;
+    border-radius: 16px;
+}
+ 
+/* our product */
+.free{
+    display: flex;
+    justify-content: space-evenly;
+    width: 240px;
+    background-color: #FCEED5;
+    height:auto;
+    margin-bottom: 16px;
+    padding:4px ;
+}
+.free img{
+    width: 20px;
+    height: 20px;
+  
+}
+#More .btn1 ,#pet .btn1{
+    border: 1px solid var(--btnColor);
+    color: var(--btnColor);
+    font-size: 10px;
+}
+#More .btn2 ,#pet .btn2{
+   color: white;
+   background-color: var(--btnColor);
+   font-size: 10px;
+}
+/* ------ */
+.card{
+    border: 1px solid #eef0f2;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+.card:hover{
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+.card .card-img-top{ border-top-left-radius: var(--radius); border-top-right-radius: var(--radius); }
+.card .btn{ font-size: 12px; }
+/* Card link hover */
+.card a:hover{ text-decoration: underline; }
+/* pet saller */
+#pet{
+    height: 326px ;
+    background: url('img/Banner\ \(2\).png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 60px ;
+    border-radius: 16px;
+}
+#pet span{
+    color: #003459;
+}
+/* footer */
+footer.site-footer{
+    margin-top: 60px;
+    background-color: #FCEED5;
+    border: 1px solid #FCEED5;
+    border-radius: 16px;
+}
+.site-footer .newsletter{
+    background-color: var(--btnColor) !important;
+}
+.site-footer .newsletter h3,
+.site-footer .newsletter p{
+    color: #ffffff;
+}
+.site-footer .newsletter input[type="email"]{
+    background: #ffffff;
+    border: none;
+    box-shadow: var(--shadow-sm);
+}
+.site-footer .newsletter button{
+    background: #ffffff;
+    border: none;
+}
+.site-footer a{
+    text-decoration: none;
+    color: var(--muted-color);
+    transition: color var(--transition);
+}
+.site-footer a:hover{
+    color: var(--btnColor);
+}
+.site-footer .social a{
+    color: var(--muted-color);
+}
+.site-footer .social a:hover{
+    color: var(--btnColor);
+}
+
+/* Form controls */
+.form-control:focus{
+    border-color: #80a7bd;
+    box-shadow: 0 0 0 0.2rem rgba(0,52,89,.15);
+}
+
+/* Global responsive helpers */
+img{ max-width: 100%; height: auto; }
+
+/* Responsive adjustments */
+@media (max-width: 992px){
+    #container{
+        height: auto;
+        position: static;
+        padding-bottom: 2rem;
+    }
+    .pets{ padding-top: 2rem; }
+}
+
+@media (max-width: 768px){
+    .pt-5 .position-absolute{
+        position: static !important;
+        top: auto;
+        transform: none;
+    }
+    #More,
+    #pet{
+        height: auto;
+        padding: 2rem 1rem;
+        background-size: cover;
+        background-position: center;
+    }
+    h1{ font-size: var(--h1-font-size); }
+    h2{ font-size: var(--h2-font-size); }
+}
+:root {
+    --h1-font-size: 1.75rem;
+    --h2-font-size: 1.25rem;
+}
